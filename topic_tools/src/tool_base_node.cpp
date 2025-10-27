@@ -116,7 +116,7 @@ std::optional<std::pair<std::string, rclcpp::QoS>> ToolBaseNode::try_discover_so
   }
 
   // Initialize QoS
-  rclcpp::QoS qos{10};
+  rclcpp::QoS qos{1};
   // Default reliability and durability to value of first endpoint
   qos.reliability(endpoint_info_vec[0].qos_profile().reliability());
   qos.durability(endpoint_info_vec[0].qos_profile().durability());
